@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="30" fill="#831513"/>
+  <rect x="8" y="8" width="112" height="112" rx="24" fill="none" stroke="#DDCBBB" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="64" y="76" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="500" letter-spacing="2" fill="#F3EEE8">ADP</text>
+</svg>
